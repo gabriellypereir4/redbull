@@ -1,0 +1,133 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* LADO ESQUERDO */
+.hero-left {
+  width: 50%;
+  background-color: #b11226;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-light {
+  background: white;
+  color: black;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn-dark {
+  background: #6d0d1c;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* SETAS */
+.arrows {
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.arrow {
+  width: 20px;
+  height: 20px;
+}
+
+.arrows button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #8e1a2d;
+  color: white;
+  cursor: pointer;
+}
+
+/* LADO DIREITO */
+.hero-right {
+  width: 50%;
+  background: #f5f5f5;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LATAS */
+.can {
+  position: absolute;
+  width: 180px;
+  transition: 0.3s;
+}
+
+/* Lata principal */
+.main {
+  position: relative;
+  z-index: 2;
+}
+
+/* Outras latas */
+.can2 {
+  right: 120px;
+  top: 100px;
+  transform: rotate(-10deg);
+}
+
+.can3 {
+  right: 20px;
+  bottom: 80px;
+  transform: rotate(10deg);
+}
+
+.can4 {
+  right: 20px;
+  bottom: 80px;
+  transform: rotate(10deg);
+}
+
+/* Hover opcional */
+.can:hover {
+  transform: scale(1.05);
+}
