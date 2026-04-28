@@ -55,7 +55,7 @@
 }
 
 .btn-dark {
-  background: #6d0d1c;
+  background: rgba(0, 0, 0, 0.2);
   color: white;
   border: none;
   padding: 12px 24px;
@@ -128,7 +128,7 @@ position: absolute;
   opacity: 0.5;
 }
 
-.can4 {
+.can-hidden {
   transform: translateX(120%) scale(0.5);
   opacity: 0;
   z-index: 1;
